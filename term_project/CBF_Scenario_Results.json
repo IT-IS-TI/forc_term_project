@@ -1,0 +1,488 @@
+[
+  {
+    "scenario": "01 | Baseline: all succeed",
+    "horizon_s": 25.0,
+    "controllers": {
+      "Nominal": {
+        "arrival_s": 6.349999999999985,
+        "min_red_m": 0.9200000000000002,
+        "orange_integral_m_s": 0.0,
+        "orange_at_arrival_m_s": 0.0,
+        "max_orange_depth_m": 0.0,
+        "orange_inside_s": 0.0,
+        "distance_m": 6.999999999530513,
+        "failed_steps": 0,
+        "first_failure_s": null,
+        "status": "Goal reached"
+      },
+      "CBF-QP": {
+        "arrival_s": 6.349999999999985,
+        "min_red_m": 0.9200000000000002,
+        "orange_integral_m_s": 0.0,
+        "orange_at_arrival_m_s": 0.0,
+        "max_orange_depth_m": 0.0,
+        "orange_inside_s": 0.0,
+        "distance_m": 6.999999999530513,
+        "failed_steps": 0,
+        "first_failure_s": null,
+        "status": "Goal reached"
+      },
+      "R-CBF-QP": {
+        "arrival_s": 6.349999999999985,
+        "min_red_m": 0.9200000000000002,
+        "orange_integral_m_s": 0.0,
+        "orange_at_arrival_m_s": 0.0,
+        "max_orange_depth_m": 0.0,
+        "orange_inside_s": 0.0,
+        "distance_m": 6.999999999530513,
+        "failed_steps": 0,
+        "first_failure_s": null,
+        "status": "Goal reached"
+      },
+      "H-CBF-QP": {
+        "arrival_s": 6.349999999999985,
+        "min_red_m": 0.9199999999999995,
+        "orange_integral_m_s": 0.0,
+        "orange_at_arrival_m_s": 0.0,
+        "max_orange_depth_m": 0.0,
+        "orange_inside_s": 0.0,
+        "distance_m": 6.999999999530513,
+        "failed_steps": 0,
+        "first_failure_s": null,
+        "status": "Goal reached"
+      }
+    }
+  },
+  {
+    "scenario": "02 | H better than R",
+    "horizon_s": 25.0,
+    "controllers": {
+      "Nominal": {
+        "arrival_s": 6.349999999999985,
+        "min_red_m": -0.67,
+        "orange_integral_m_s": 0.04077919374771213,
+        "orange_at_arrival_m_s": 0.04077919374771213,
+        "max_orange_depth_m": 0.07999999999999985,
+        "orange_inside_s": 0.65,
+        "distance_m": 6.999999999530513,
+        "failed_steps": 0,
+        "first_failure_s": null,
+        "status": "Goal reached"
+      },
+      "CBF-QP": {
+        "arrival_s": null,
+        "min_red_m": 0.35064217561904776,
+        "orange_integral_m_s": 0.0,
+        "orange_at_arrival_m_s": null,
+        "max_orange_depth_m": 0.0,
+        "orange_inside_s": 0.0,
+        "distance_m": 3.244125205340317,
+        "failed_steps": 0,
+        "first_failure_s": null,
+        "status": "Stopped / local deadlock"
+      },
+      "R-CBF-QP": {
+        "arrival_s": 16.150000000000095,
+        "min_red_m": 0.34639641520162023,
+        "orange_integral_m_s": 0.5362141920279352,
+        "orange_at_arrival_m_s": 0.5362141920279352,
+        "max_orange_depth_m": 0.17770014074046836,
+        "orange_inside_s": 5.559999999999989,
+        "distance_m": 7.811837805750951,
+        "failed_steps": 0,
+        "first_failure_s": null,
+        "status": "Goal reached"
+      },
+      "H-CBF-QP": {
+        "arrival_s": 13.100000000000051,
+        "min_red_m": 0.4090455776475984,
+        "orange_integral_m_s": 0.2843831600609314,
+        "orange_at_arrival_m_s": 0.2843831600609314,
+        "max_orange_depth_m": 0.14389644838970694,
+        "orange_inside_s": 3.289999999999997,
+        "distance_m": 7.819142985840692,
+        "failed_steps": 0,
+        "first_failure_s": null,
+        "status": "Goal reached"
+      }
+    }
+  },
+  {
+    "scenario": "03 | R better than H",
+    "horizon_s": 25.0,
+    "controllers": {
+      "Nominal": {
+        "arrival_s": 6.349999999999985,
+        "min_red_m": -0.38,
+        "orange_integral_m_s": 0.0,
+        "orange_at_arrival_m_s": 0.0,
+        "max_orange_depth_m": 0.0,
+        "orange_inside_s": 0.0,
+        "distance_m": 6.999999999530513,
+        "failed_steps": 0,
+        "first_failure_s": null,
+        "status": "Goal reached"
+      },
+      "CBF-QP": {
+        "arrival_s": 10.95000000000002,
+        "min_red_m": 0.2558889238572851,
+        "orange_integral_m_s": 0.0,
+        "orange_at_arrival_m_s": 0.0,
+        "max_orange_depth_m": 0.0,
+        "orange_inside_s": 0.0,
+        "distance_m": 7.765876406066306,
+        "failed_steps": 0,
+        "first_failure_s": null,
+        "status": "Goal reached"
+      },
+      "R-CBF-QP": {
+        "arrival_s": 12.200000000000038,
+        "min_red_m": 0.251967470345524,
+        "orange_integral_m_s": 0.0,
+        "orange_at_arrival_m_s": 0.0,
+        "max_orange_depth_m": 0.0,
+        "orange_inside_s": 0.0,
+        "distance_m": 7.771301864299649,
+        "failed_steps": 0,
+        "first_failure_s": null,
+        "status": "Goal reached"
+      },
+      "H-CBF-QP": {
+        "arrival_s": 16.000000000000092,
+        "min_red_m": 0.24851381213345258,
+        "orange_integral_m_s": 0.2882516748904696,
+        "orange_at_arrival_m_s": 0.2882516748904696,
+        "max_orange_depth_m": 0.32999491433471334,
+        "orange_inside_s": 1.5200000000000007,
+        "distance_m": 7.589779709534351,
+        "failed_steps": 0,
+        "first_failure_s": null,
+        "status": "Goal reached"
+      }
+    }
+  },
+  {
+    "scenario": "04 | H reference failure (small)",
+    "horizon_s": 25.0,
+    "controllers": {
+      "Nominal": {
+        "arrival_s": 6.349999999999985,
+        "min_red_m": -0.38,
+        "orange_integral_m_s": 0.0,
+        "orange_at_arrival_m_s": 0.0,
+        "max_orange_depth_m": 0.0,
+        "orange_inside_s": 0.0,
+        "distance_m": 6.999999999530513,
+        "failed_steps": 0,
+        "first_failure_s": null,
+        "status": "Goal reached"
+      },
+      "CBF-QP": {
+        "arrival_s": null,
+        "min_red_m": 0.26880136591746173,
+        "orange_integral_m_s": 0.0,
+        "orange_at_arrival_m_s": null,
+        "max_orange_depth_m": 0.0,
+        "orange_inside_s": 0.0,
+        "distance_m": 2.575193706507616,
+        "failed_steps": 0,
+        "first_failure_s": null,
+        "status": "Stopped / local deadlock"
+      },
+      "R-CBF-QP": {
+        "arrival_s": 9.149999999999995,
+        "min_red_m": 0.24872677000735866,
+        "orange_integral_m_s": 0.2818881897969909,
+        "orange_at_arrival_m_s": 0.2818881897969909,
+        "max_orange_depth_m": 0.33020876082478595,
+        "orange_inside_s": 1.5400000000000007,
+        "distance_m": 7.264314314380853,
+        "failed_steps": 0,
+        "first_failure_s": null,
+        "status": "Goal reached"
+      },
+      "H-CBF-QP": {
+        "arrival_s": null,
+        "min_red_m": 0.2529243505214088,
+        "orange_integral_m_s": 2.218862840133766,
+        "orange_at_arrival_m_s": null,
+        "max_orange_depth_m": 0.10519866362088282,
+        "orange_inside_s": 21.285000000000167,
+        "distance_m": 3.1080571861002513,
+        "failed_steps": 418,
+        "first_failure_s": 4.099999999999993,
+        "status": "Orange reference infeasible / frozen"
+      }
+    }
+  },
+  {
+    "scenario": "05 | H reference failure (large)",
+    "horizon_s": 25.0,
+    "controllers": {
+      "Nominal": {
+        "arrival_s": 6.349999999999985,
+        "min_red_m": -0.2699999999999998,
+        "orange_integral_m_s": 0.7361420354411393,
+        "orange_at_arrival_m_s": 0.7361420354411393,
+        "max_orange_depth_m": 0.6699999999999999,
+        "orange_inside_s": 1.6500000000000008,
+        "distance_m": 6.999999999530513,
+        "failed_steps": 0,
+        "first_failure_s": null,
+        "status": "Goal reached"
+      },
+      "CBF-QP": {
+        "arrival_s": null,
+        "min_red_m": 0.4705999978284432,
+        "orange_integral_m_s": 0.0,
+        "orange_at_arrival_m_s": null,
+        "max_orange_depth_m": 0.0,
+        "orange_inside_s": 0.0,
+        "distance_m": 2.184876104110736,
+        "failed_steps": 0,
+        "first_failure_s": null,
+        "status": "Stopped / local deadlock"
+      },
+      "R-CBF-QP": {
+        "arrival_s": 17.35000000000011,
+        "min_red_m": 0.255368509756152,
+        "orange_integral_m_s": 3.89112946566166,
+        "orange_at_arrival_m_s": 3.89112946566166,
+        "max_orange_depth_m": 1.1948472928481846,
+        "orange_inside_s": 8.229999999999983,
+        "distance_m": 7.500180207524626,
+        "failed_steps": 0,
+        "first_failure_s": null,
+        "status": "Goal reached"
+      },
+      "H-CBF-QP": {
+        "arrival_s": null,
+        "min_red_m": 0.2555487742604947,
+        "orange_integral_m_s": 16.263974673701036,
+        "orange_at_arrival_m_s": null,
+        "max_orange_depth_m": 0.9667921910852437,
+        "orange_inside_s": 20.475000000000158,
+        "distance_m": 3.683385022792003,
+        "failed_steps": 279,
+        "first_failure_s": 11.050000000000022,
+        "status": "Orange reference infeasible / frozen"
+      }
+    }
+  },
+  {
+    "scenario": "06 | Local deadlock",
+    "horizon_s": 25.0,
+    "controllers": {
+      "Nominal": {
+        "arrival_s": 6.349999999999985,
+        "min_red_m": -0.68,
+        "orange_integral_m_s": 0.0,
+        "orange_at_arrival_m_s": 0.0,
+        "max_orange_depth_m": 0.0,
+        "orange_inside_s": 0.0,
+        "distance_m": 6.999999999530513,
+        "failed_steps": 0,
+        "first_failure_s": null,
+        "status": "Goal reached"
+      },
+      "CBF-QP": {
+        "arrival_s": null,
+        "min_red_m": 0.29927365266400485,
+        "orange_integral_m_s": 0.0,
+        "orange_at_arrival_m_s": null,
+        "max_orange_depth_m": 0.0,
+        "orange_inside_s": 0.0,
+        "distance_m": 1.7700508131160517,
+        "failed_steps": 0,
+        "first_failure_s": null,
+        "status": "Stopped / local deadlock"
+      },
+      "R-CBF-QP": {
+        "arrival_s": null,
+        "min_red_m": 0.29927365266400485,
+        "orange_integral_m_s": 0.0,
+        "orange_at_arrival_m_s": null,
+        "max_orange_depth_m": 0.0,
+        "orange_inside_s": 0.0,
+        "distance_m": 1.7700508131160517,
+        "failed_steps": 0,
+        "first_failure_s": null,
+        "status": "Stopped / local deadlock"
+      },
+      "H-CBF-QP": {
+        "arrival_s": null,
+        "min_red_m": 0.24781745125206234,
+        "orange_integral_m_s": 0.0,
+        "orange_at_arrival_m_s": null,
+        "max_orange_depth_m": 0.0,
+        "orange_inside_s": 0.0,
+        "distance_m": 3.3023998239880905,
+        "failed_steps": 0,
+        "first_failure_s": null,
+        "status": "Stopped / local deadlock"
+      }
+    }
+  },
+  {
+    "scenario": "07 | A* detour",
+    "horizon_s": 25.0,
+    "controllers": {
+      "Nominal": {
+        "arrival_s": 19.35000000000014,
+        "min_red_m": 0.3913738642428073,
+        "orange_integral_m_s": 0.0,
+        "orange_at_arrival_m_s": 0.0,
+        "max_orange_depth_m": 0.0,
+        "orange_inside_s": 0.0,
+        "distance_m": 8.048739872934657,
+        "failed_steps": 0,
+        "first_failure_s": null,
+        "status": "Goal reached"
+      },
+      "CBF-QP": {
+        "arrival_s": 19.35000000000014,
+        "min_red_m": 0.3913738642428073,
+        "orange_integral_m_s": 0.0,
+        "orange_at_arrival_m_s": 0.0,
+        "max_orange_depth_m": 0.0,
+        "orange_inside_s": 0.0,
+        "distance_m": 8.048739872934657,
+        "failed_steps": 0,
+        "first_failure_s": null,
+        "status": "Goal reached"
+      },
+      "R-CBF-QP": {
+        "arrival_s": 19.35000000000014,
+        "min_red_m": 0.3913738642428073,
+        "orange_integral_m_s": 0.0,
+        "orange_at_arrival_m_s": 0.0,
+        "max_orange_depth_m": 0.0,
+        "orange_inside_s": 0.0,
+        "distance_m": 8.048739872934657,
+        "failed_steps": 0,
+        "first_failure_s": null,
+        "status": "Goal reached"
+      },
+      "H-CBF-QP": {
+        "arrival_s": 19.35000000000014,
+        "min_red_m": 0.3913738642428073,
+        "orange_integral_m_s": 0.0,
+        "orange_at_arrival_m_s": 0.0,
+        "max_orange_depth_m": 0.0,
+        "orange_inside_s": 0.0,
+        "distance_m": 8.048739872934659,
+        "failed_steps": 0,
+        "first_failure_s": null,
+        "status": "Goal reached"
+      }
+    }
+  },
+  {
+    "scenario": "08 | Near-equivalent R and H",
+    "horizon_s": 25.0,
+    "controllers": {
+      "Nominal": {
+        "arrival_s": 6.349999999999985,
+        "min_red_m": -0.38,
+        "orange_integral_m_s": 0.0,
+        "orange_at_arrival_m_s": 0.0,
+        "max_orange_depth_m": 0.0,
+        "orange_inside_s": 0.0,
+        "distance_m": 6.999999999530513,
+        "failed_steps": 0,
+        "first_failure_s": null,
+        "status": "Goal reached"
+      },
+      "CBF-QP": {
+        "arrival_s": null,
+        "min_red_m": 0.2881223230570982,
+        "orange_integral_m_s": 0.0,
+        "orange_at_arrival_m_s": null,
+        "max_orange_depth_m": 0.0,
+        "orange_inside_s": 0.0,
+        "distance_m": 2.51037435631344,
+        "failed_steps": 0,
+        "first_failure_s": null,
+        "status": "Stopped / local deadlock"
+      },
+      "R-CBF-QP": {
+        "arrival_s": 11.750000000000032,
+        "min_red_m": 0.25320357435832375,
+        "orange_integral_m_s": 0.4125934293496551,
+        "orange_at_arrival_m_s": 0.4125934293496551,
+        "max_orange_depth_m": 0.33310810775840727,
+        "orange_inside_s": 2.669999999999999,
+        "distance_m": 7.165039382259831,
+        "failed_steps": 0,
+        "first_failure_s": null,
+        "status": "Goal reached"
+      },
+      "H-CBF-QP": {
+        "arrival_s": 11.750000000000032,
+        "min_red_m": 0.2536087343055117,
+        "orange_integral_m_s": 0.41463536402018064,
+        "orange_at_arrival_m_s": 0.41463536402018064,
+        "max_orange_depth_m": 0.3333162049670044,
+        "orange_inside_s": 2.689999999999999,
+        "distance_m": 7.154200299588558,
+        "failed_steps": 0,
+        "first_failure_s": null,
+        "status": "Goal reached"
+      }
+    }
+  },
+  {
+    "scenario": "09 | R deadlock, H succeeds",
+    "horizon_s": 25.0,
+    "controllers": {
+      "Nominal": {
+        "arrival_s": 6.349999999999985,
+        "min_red_m": -1.0699999999999998,
+        "orange_integral_m_s": 0.2041579168903586,
+        "orange_at_arrival_m_s": 0.2041579168903586,
+        "max_orange_depth_m": 0.32,
+        "orange_inside_s": 0.9100000000000004,
+        "distance_m": 6.999999999530513,
+        "failed_steps": 0,
+        "first_failure_s": null,
+        "status": "Goal reached"
+      },
+      "CBF-QP": {
+        "arrival_s": null,
+        "min_red_m": 0.30679590587282934,
+        "orange_integral_m_s": 0.0,
+        "orange_at_arrival_m_s": null,
+        "max_orange_depth_m": 0.0,
+        "orange_inside_s": 0.0,
+        "distance_m": 2.122539556638713,
+        "failed_steps": 0,
+        "first_failure_s": null,
+        "status": "Stopped / local deadlock"
+      },
+      "R-CBF-QP": {
+        "arrival_s": null,
+        "min_red_m": 0.30679590587282934,
+        "orange_integral_m_s": 0.0,
+        "orange_at_arrival_m_s": null,
+        "max_orange_depth_m": 0.0,
+        "orange_inside_s": 0.0,
+        "distance_m": 2.122539556638713,
+        "failed_steps": 0,
+        "first_failure_s": null,
+        "status": "Stopped / local deadlock"
+      },
+      "H-CBF-QP": {
+        "arrival_s": 8.79999999999999,
+        "min_red_m": 0.2553380936821319,
+        "orange_integral_m_s": 0.0,
+        "orange_at_arrival_m_s": 0.0,
+        "max_orange_depth_m": 0.0,
+        "orange_inside_s": 0.0,
+        "distance_m": 7.915745080640723,
+        "failed_steps": 0,
+        "first_failure_s": null,
+        "status": "Goal reached"
+      }
+    }
+  }
+]
